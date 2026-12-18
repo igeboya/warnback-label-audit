@@ -1,4 +1,4 @@
-# Manual audit rubric
+# Spot check rubric
 
 Manual spot check by the author: does the quoted label text support the stated claim. Not a clinical or regulatory review. Assessment columns are left blank for the author; no one else fills them.
 
