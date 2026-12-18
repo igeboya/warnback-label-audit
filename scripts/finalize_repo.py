@@ -136,7 +136,7 @@ Live Savant calls require SUBQ_API_KEY in the environment and the --execute flag
 
 ## Limits
 
-This is an audit of official label text, not medical advice. Do not use it for treatment decisions. This project is not affiliated with the FDA and does not imply FDA endorsement. Read the full official label and consult a healthcare professional. FAERS and recall layers are a descriptive pool: no causal or quantitative claim. Core selection was richest-first, keeping 425 of 520 boxed-warning labels and dropping the 95 shortest whole, so results describe the corpus as provided and selection bias is explicit. The Rx layer is thin at 6 labels versus 543 OTC labels, making the Rx side of Q11 weak. Manual audit wording is author, not licensed pharmacist; the audit sample, seed and rubric are in `results/manual_audit.csv` and `results/manual_audit_README.md`. Manual audit in progress: 0 of {audit_total} reviewed.
+This is an audit of official label text, not medical advice. Do not use it for treatment decisions. This project is not affiliated with the FDA and does not imply FDA endorsement. Read the full official label and consult a healthcare professional. FAERS and recall layers are a descriptive pool: no causal or quantitative claim. Core selection was richest-first, keeping 425 of 520 boxed-warning labels and dropping the 95 shortest whole, so results describe the corpus as provided and selection bias is explicit. The Rx layer is thin at 6 labels versus 543 OTC labels, making the Rx side of Q11 weak. Manual spot check by the author: does the quoted label text support the stated claim. Not a clinical or regulatory review.
 
 Data: openFDA, CC0. Built with SubQ Savant for ContextMaxxing, Best Document Intelligence.
 """
