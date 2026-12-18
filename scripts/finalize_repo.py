@@ -37,7 +37,7 @@ with open(REPO / 'results' / 'manual_audit.csv', 'w', newline='') as f:
         for qid, c in items:
             cit = c['citations'][0] if c['citations'] else {}
             w.writerow([qid, c['id'], cohort, SEED if cohort == 'verified_random_sample' else 'specified',
-                        c.get('statement',''), cit.get('code',''), cit.get('section',''), '', '', '', 'pharmacy graduate review'])
+                        c.get('statement',''), cit.get('code',''), cit.get('section',''), '', '', '', 'author'])
 (REPO / 'results' / 'manual_audit_README.md').write_text(f"""# Manual audit rubric
 
 Assessment columns are left blank for the author; no one else fills them.
@@ -136,7 +136,7 @@ Live Savant calls require SUBQ_API_KEY in the environment and the --execute flag
 
 ## Limits
 
-This is an audit of official label text, not medical advice. Do not use it for treatment decisions. This project is not affiliated with the FDA and does not imply FDA endorsement. Read the full official label and consult a healthcare professional. FAERS and recall layers are a descriptive pool: no causal or quantitative claim. Core selection was richest-first, keeping 425 of 520 boxed-warning labels and dropping the 95 shortest whole, so results describe the corpus as provided and selection bias is explicit. The Rx layer is thin at 6 labels versus 543 OTC labels, making the Rx side of Q11 weak. Manual audit wording is pharmacy graduate review, not licensed pharmacist; the audit sample, seed and rubric are in `results/manual_audit.csv` and `results/manual_audit_README.md`. Manual audit in progress: 0 of {audit_total} reviewed.
+This is an audit of official label text, not medical advice. Do not use it for treatment decisions. This project is not affiliated with the FDA and does not imply FDA endorsement. Read the full official label and consult a healthcare professional. FAERS and recall layers are a descriptive pool: no causal or quantitative claim. Core selection was richest-first, keeping 425 of 520 boxed-warning labels and dropping the 95 shortest whole, so results describe the corpus as provided and selection bias is explicit. The Rx layer is thin at 6 labels versus 543 OTC labels, making the Rx side of Q11 weak. Manual audit wording is author, not licensed pharmacist; the audit sample, seed and rubric are in `results/manual_audit.csv` and `results/manual_audit_README.md`. Manual audit in progress: 0 of {audit_total} reviewed.
 
 Data: openFDA, CC0. Built with SubQ Savant for ContextMaxxing, Best Document Intelligence.
 """
