@@ -1,0 +1,5286 @@
+{
+ "bm25_top50": {
+  "Q01": [
+   {
+    "rank": 1,
+    "code": "DRUG-0841",
+    "section": "warnings_and_cautions",
+    "score": 22.9208
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0349",
+    "section": "boxed_warning",
+    "score": 21.8501
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0236",
+    "section": "boxed_warning",
+    "score": 21.7224
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0239",
+    "section": "boxed_warning",
+    "score": 21.7224
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0298",
+    "section": "boxed_warning",
+    "score": 21.7224
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0249",
+    "section": "boxed_warning",
+    "score": 21.5852
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0326",
+    "section": "boxed_warning",
+    "score": 21.5626
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0293",
+    "section": "boxed_warning",
+    "score": 21.5513
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0264",
+    "section": "boxed_warning",
+    "score": 21.2835
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0124",
+    "section": "boxed_warning",
+    "score": 21.2763
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0142",
+    "section": "boxed_warning",
+    "score": 21.2763
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0045",
+    "section": "boxed_warning",
+    "score": 20.2129
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0236",
+    "section": "warnings_and_cautions",
+    "score": 19.5025
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0071",
+    "section": "pregnancy",
+    "score": 17.7895
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0405",
+    "section": "pregnancy",
+    "score": 17.7144
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0178",
+    "section": "boxed_warning",
+    "score": 17.5475
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0267",
+    "section": "boxed_warning",
+    "score": 17.1648
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0199",
+    "section": "boxed_warning",
+    "score": 17.0454
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0033",
+    "section": "boxed_warning",
+    "score": 17.0104
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0072",
+    "section": "boxed_warning",
+    "score": 16.6655
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0112",
+    "section": "boxed_warning",
+    "score": 16.649
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0125",
+    "section": "boxed_warning",
+    "score": 16.6468
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0022",
+    "section": "boxed_warning",
+    "score": 16.5379
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0022",
+    "section": "warnings_and_cautions",
+    "score": 16.1747
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0230",
+    "section": "warnings_and_cautions",
+    "score": 15.8639
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0071",
+    "section": "boxed_warning",
+    "score": 15.787
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0003",
+    "section": "pregnancy",
+    "score": 15.7311
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0017",
+    "section": "pregnancy",
+    "score": 15.7023
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0045",
+    "section": "warnings_and_cautions",
+    "score": 15.6469
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0042",
+    "section": "boxed_warning",
+    "score": 15.4796
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0121",
+    "section": "warnings_and_cautions",
+    "score": 15.4012
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0058",
+    "section": "boxed_warning",
+    "score": 15.3316
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0024",
+    "section": "boxed_warning",
+    "score": 15.2626
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0028",
+    "section": "boxed_warning",
+    "score": 15.2398
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0183",
+    "section": "warnings_and_cautions",
+    "score": 15.1901
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0023",
+    "section": "contraindications",
+    "score": 15.1666
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0027",
+    "section": "contraindications",
+    "score": 15.1666
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0047",
+    "section": "boxed_warning",
+    "score": 15.1356
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0106",
+    "section": "warnings_and_cautions",
+    "score": 15.0541
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0068",
+    "section": "warnings_and_cautions",
+    "score": 15.0496
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0071",
+    "section": "use_in_specific_populations",
+    "score": 14.9992
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0294",
+    "section": "boxed_warning",
+    "score": 14.9902
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0199",
+    "section": "warnings",
+    "score": 14.9399
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0254",
+    "section": "warnings_and_cautions",
+    "score": 14.9376
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0126",
+    "section": "boxed_warning",
+    "score": 14.9259
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0292",
+    "section": "drug_interactions",
+    "score": 14.9194
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0213",
+    "section": "boxed_warning",
+    "score": 14.7359
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0139",
+    "section": "boxed_warning",
+    "score": 14.6669
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0349",
+    "section": "warnings_and_cautions",
+    "score": 14.6601
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0120",
+    "section": "warnings_and_cautions",
+    "score": 14.6257
+   }
+  ],
+  "Q02": [
+   {
+    "rank": 1,
+    "code": "DRUG-0097",
+    "section": "contraindications",
+    "score": 28.4593
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 27.402
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0246",
+    "section": "warnings_and_cautions",
+    "score": 26.658
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0259",
+    "section": "drug_interactions",
+    "score": 26.3718
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0352",
+    "section": "drug_interactions",
+    "score": 26.115
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0140",
+    "section": "drug_interactions",
+    "score": 25.5059
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0186",
+    "section": "drug_interactions",
+    "score": 25.5044
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0423",
+    "section": "drug_interactions",
+    "score": 25.3475
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0135",
+    "section": "drug_interactions",
+    "score": 25.3462
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0290",
+    "section": "drug_interactions",
+    "score": 25.0108
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0255",
+    "section": "warnings_and_cautions",
+    "score": 24.6475
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0318",
+    "section": "use_in_specific_populations",
+    "score": 24.5667
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0006",
+    "section": "drug_interactions",
+    "score": 24.3121
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0318",
+    "section": "pregnancy",
+    "score": 23.5681
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0114",
+    "section": "use_in_specific_populations",
+    "score": 23.3641
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0179",
+    "section": "warnings_and_cautions",
+    "score": 23.2121
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0241",
+    "section": "warnings_and_cautions",
+    "score": 23.1644
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0356",
+    "section": "drug_interactions",
+    "score": 23.1482
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0379",
+    "section": "drug_interactions",
+    "score": 22.9751
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0006",
+    "section": "warnings_and_cautions",
+    "score": 22.8633
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0288",
+    "section": "pregnancy",
+    "score": 22.6684
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0241",
+    "section": "boxed_warning",
+    "score": 22.5142
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0155",
+    "section": "warnings_and_cautions",
+    "score": 22.4744
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0127",
+    "section": "warnings_and_cautions",
+    "score": 22.4721
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0347",
+    "section": "boxed_warning",
+    "score": 22.3024
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0213",
+    "section": "warnings",
+    "score": 22.2123
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0025",
+    "section": "warnings_and_cautions",
+    "score": 22.1423
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0135",
+    "section": "drug_interactions",
+    "score": 22.1371
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0120",
+    "section": "warnings_and_cautions",
+    "score": 22.0268
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0290",
+    "section": "drug_interactions",
+    "score": 21.7859
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0387",
+    "section": "warnings_and_cautions",
+    "score": 21.7098
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 21.6674
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0373",
+    "section": "boxed_warning",
+    "score": 21.6005
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 21.5398
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0205",
+    "section": "warnings_and_cautions",
+    "score": 21.5068
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0213",
+    "section": "boxed_warning",
+    "score": 21.4454
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0355",
+    "section": "pregnancy",
+    "score": 21.3304
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0186",
+    "section": "warnings_and_cautions",
+    "score": 21.3069
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0262",
+    "section": "drug_interactions",
+    "score": 21.2431
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0140",
+    "section": "warnings_and_cautions",
+    "score": 21.2017
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0097",
+    "section": "use_in_specific_populations",
+    "score": 21.1722
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0328",
+    "section": "contraindications",
+    "score": 21.1642
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0138",
+    "section": "warnings_and_cautions",
+    "score": 21.1323
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0339",
+    "section": "warnings_and_cautions",
+    "score": 21.1093
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0262",
+    "section": "warnings_and_cautions",
+    "score": 21.0877
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0259",
+    "section": "warnings_and_cautions",
+    "score": 20.8213
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0006",
+    "section": "drug_interactions",
+    "score": 20.7149
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0196",
+    "section": "warnings_and_cautions",
+    "score": 20.6517
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0385",
+    "section": "use_in_specific_populations",
+    "score": 20.5783
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0095",
+    "section": "use_in_specific_populations",
+    "score": 20.4664
+   }
+  ],
+  "Q03": [
+   {
+    "rank": 1,
+    "code": "DRUG-0025",
+    "section": "warnings_and_cautions",
+    "score": 29.0081
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0152",
+    "section": "drug_interactions",
+    "score": 24.7395
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0265",
+    "section": "drug_interactions",
+    "score": 24.3985
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0242",
+    "section": "drug_interactions",
+    "score": 23.8777
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0144",
+    "section": "drug_interactions",
+    "score": 23.4112
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0168",
+    "section": "warnings_and_cautions",
+    "score": 23.098
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0025",
+    "section": "warnings_and_cautions",
+    "score": 22.8945
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0374",
+    "section": "warnings_and_cautions",
+    "score": 22.665
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0118",
+    "section": "use_in_specific_populations",
+    "score": 21.8964
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0126",
+    "section": "boxed_warning",
+    "score": 21.4431
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0042",
+    "section": "boxed_warning",
+    "score": 21.367
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0217",
+    "section": "drug_interactions",
+    "score": 21.3121
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0236",
+    "section": "warnings_and_cautions",
+    "score": 21.2827
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0137",
+    "section": "warnings_and_cautions",
+    "score": 21.1354
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0024",
+    "section": "boxed_warning",
+    "score": 21.0976
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0095",
+    "section": "use_in_specific_populations",
+    "score": 20.8089
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0263",
+    "section": "warnings_and_cautions",
+    "score": 20.8075
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0269",
+    "section": "warnings_and_cautions",
+    "score": 20.7877
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0086",
+    "section": "warnings_and_cautions",
+    "score": 20.7841
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0101",
+    "section": "warnings",
+    "score": 20.7327
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0046",
+    "section": "warnings",
+    "score": 20.7294
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0018",
+    "section": "warnings_and_cautions",
+    "score": 20.7188
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0034",
+    "section": "warnings_and_cautions",
+    "score": 20.7081
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0017",
+    "section": "boxed_warning",
+    "score": 20.6676
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0249",
+    "section": "warnings_and_cautions",
+    "score": 20.3955
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0134",
+    "section": "drug_interactions",
+    "score": 20.3616
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0008",
+    "section": "boxed_warning",
+    "score": 19.9037
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0236",
+    "section": "boxed_warning",
+    "score": 19.8281
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0239",
+    "section": "boxed_warning",
+    "score": 19.8281
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0298",
+    "section": "boxed_warning",
+    "score": 19.8281
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0044",
+    "section": "warnings_and_cautions",
+    "score": 19.7418
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0003",
+    "section": "boxed_warning",
+    "score": 19.7099
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0249",
+    "section": "boxed_warning",
+    "score": 19.6855
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0326",
+    "section": "boxed_warning",
+    "score": 19.6613
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0162",
+    "section": "drug_interactions",
+    "score": 19.6585
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0293",
+    "section": "boxed_warning",
+    "score": 19.6487
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0040",
+    "section": "warnings_and_cautions",
+    "score": 19.5624
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0090",
+    "section": "warnings_and_cautions",
+    "score": 19.5204
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0087",
+    "section": "drug_interactions",
+    "score": 19.5054
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0298",
+    "section": "warnings_and_cautions",
+    "score": 19.4186
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0349",
+    "section": "boxed_warning",
+    "score": 19.3861
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0206",
+    "section": "drug_interactions",
+    "score": 19.3665
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0124",
+    "section": "boxed_warning",
+    "score": 19.3544
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0142",
+    "section": "boxed_warning",
+    "score": 19.3544
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0085",
+    "section": "boxed_warning",
+    "score": 19.3456
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0068",
+    "section": "boxed_warning",
+    "score": 19.2669
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0002",
+    "section": "drug_interactions",
+    "score": 19.2661
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0264",
+    "section": "boxed_warning",
+    "score": 19.1755
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 19.0552
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0350",
+    "section": "drug_interactions",
+    "score": 18.9936
+   }
+  ],
+  "Q04": [
+   {
+    "rank": 1,
+    "code": "DRUG-0040",
+    "section": "warnings_and_cautions",
+    "score": 20.8652
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0292",
+    "section": "warnings_and_cautions",
+    "score": 20.0798
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0342",
+    "section": "warnings_and_cautions",
+    "score": 19.9838
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0059",
+    "section": "warnings_and_cautions",
+    "score": 19.628
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0090",
+    "section": "warnings_and_cautions",
+    "score": 19.0858
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0118",
+    "section": "use_in_specific_populations",
+    "score": 19.053
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0213",
+    "section": "boxed_warning",
+    "score": 17.861
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0280",
+    "section": "pregnancy",
+    "score": 17.8467
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0282",
+    "section": "use_in_specific_populations",
+    "score": 17.6491
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0231",
+    "section": "use_in_specific_populations",
+    "score": 17.5768
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0320",
+    "section": "use_in_specific_populations",
+    "score": 17.5762
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0275",
+    "section": "use_in_specific_populations",
+    "score": 17.3928
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0093",
+    "section": "warnings_and_cautions",
+    "score": 17.3815
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0216",
+    "section": "use_in_specific_populations",
+    "score": 17.2988
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0223",
+    "section": "use_in_specific_populations",
+    "score": 17.2937
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0262",
+    "section": "warnings_and_cautions",
+    "score": 17.1687
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0137",
+    "section": "warnings_and_cautions",
+    "score": 17.1129
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0270",
+    "section": "warnings_and_cautions",
+    "score": 16.8977
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0350",
+    "section": "drug_interactions",
+    "score": 16.8812
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0062",
+    "section": "use_in_specific_populations",
+    "score": 16.8056
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0020",
+    "section": "use_in_specific_populations",
+    "score": 16.7155
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0285",
+    "section": "use_in_specific_populations",
+    "score": 16.5612
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0068",
+    "section": "use_in_specific_populations",
+    "score": 16.4226
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 16.408
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0101",
+    "section": "warnings",
+    "score": 16.2859
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-1266",
+    "section": "use_in_specific_populations",
+    "score": 16.1355
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0411",
+    "section": "warnings_and_cautions",
+    "score": 15.9386
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0018",
+    "section": "warnings_and_cautions",
+    "score": 15.8926
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0339",
+    "section": "warnings_and_cautions",
+    "score": 15.873
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0046",
+    "section": "warnings",
+    "score": 15.8173
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0171",
+    "section": "use_in_specific_populations",
+    "score": 15.7332
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-1033",
+    "section": "warnings",
+    "score": 15.6799
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0114",
+    "section": "use_in_specific_populations",
+    "score": 15.6247
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0224",
+    "section": "boxed_warning",
+    "score": 15.537
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0228",
+    "section": "boxed_warning",
+    "score": 15.5285
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0020",
+    "section": "warnings_and_cautions",
+    "score": 15.5136
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0101",
+    "section": "warnings",
+    "score": 15.4736
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0224",
+    "section": "warnings",
+    "score": 15.4539
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0228",
+    "section": "warnings",
+    "score": 15.4539
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0233",
+    "section": "use_in_specific_populations",
+    "score": 15.4501
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0168",
+    "section": "warnings_and_cautions",
+    "score": 15.3602
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0115",
+    "section": "use_in_specific_populations",
+    "score": 15.2866
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0011",
+    "section": "warnings_and_cautions",
+    "score": 15.0869
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0357",
+    "section": "warnings_and_cautions",
+    "score": 15.0743
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0211",
+    "section": "warnings_and_cautions",
+    "score": 15.0137
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 14.9894
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0044",
+    "section": "warnings_and_cautions",
+    "score": 14.9763
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0044",
+    "section": "use_in_specific_populations",
+    "score": 14.9182
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0215",
+    "section": "drug_interactions",
+    "score": 14.7451
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0308",
+    "section": "use_in_specific_populations",
+    "score": 14.7152
+   }
+  ],
+  "Q05": [
+   {
+    "rank": 1,
+    "code": "DRUG-0423",
+    "section": "drug_interactions",
+    "score": 29.1727
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0213",
+    "section": "boxed_warning",
+    "score": 28.4945
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0140",
+    "section": "drug_interactions",
+    "score": 26.9659
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0186",
+    "section": "drug_interactions",
+    "score": 26.9659
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0259",
+    "section": "drug_interactions",
+    "score": 26.805
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0352",
+    "section": "drug_interactions",
+    "score": 25.6104
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0318",
+    "section": "use_in_specific_populations",
+    "score": 25.3685
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0097",
+    "section": "contraindications",
+    "score": 25.3125
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 24.8907
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0138",
+    "section": "use_in_specific_populations",
+    "score": 24.0908
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0213",
+    "section": "warnings",
+    "score": 24.0668
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0251",
+    "section": "use_in_specific_populations",
+    "score": 23.865
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0209",
+    "section": "use_in_specific_populations",
+    "score": 23.7839
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0416",
+    "section": "use_in_specific_populations",
+    "score": 23.5888
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0040",
+    "section": "warnings_and_cautions",
+    "score": 23.5493
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0355",
+    "section": "use_in_specific_populations",
+    "score": 23.4098
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0417",
+    "section": "pregnancy",
+    "score": 22.6651
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0114",
+    "section": "use_in_specific_populations",
+    "score": 22.6379
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0241",
+    "section": "warnings_and_cautions",
+    "score": 22.4459
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0387",
+    "section": "warnings_and_cautions",
+    "score": 22.3836
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0355",
+    "section": "pregnancy",
+    "score": 22.3514
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0134",
+    "section": "use_in_specific_populations",
+    "score": 22.3211
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0095",
+    "section": "use_in_specific_populations",
+    "score": 22.3001
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0222",
+    "section": "use_in_specific_populations",
+    "score": 22.2631
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0162",
+    "section": "use_in_specific_populations",
+    "score": 22.2463
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0373",
+    "section": "boxed_warning",
+    "score": 22.2102
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0006",
+    "section": "drug_interactions",
+    "score": 22.0664
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0246",
+    "section": "warnings_and_cautions",
+    "score": 22.0236
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0270",
+    "section": "pregnancy",
+    "score": 21.9845
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0270",
+    "section": "use_in_specific_populations",
+    "score": 21.9519
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0388",
+    "section": "drug_interactions",
+    "score": 21.9453
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0241",
+    "section": "boxed_warning",
+    "score": 21.9416
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0262",
+    "section": "drug_interactions",
+    "score": 21.9111
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0123",
+    "section": "drug_interactions",
+    "score": 21.8796
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0088",
+    "section": "use_in_specific_populations",
+    "score": 21.8185
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 21.6822
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0135",
+    "section": "drug_interactions",
+    "score": 21.6715
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0350",
+    "section": "drug_interactions",
+    "score": 21.5816
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0328",
+    "section": "contraindications",
+    "score": 21.5321
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0169",
+    "section": "boxed_warning",
+    "score": 21.529
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0373",
+    "section": "contraindications",
+    "score": 21.5069
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0358",
+    "section": "contraindications",
+    "score": 21.4849
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0210",
+    "section": "use_in_specific_populations",
+    "score": 21.2617
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0011",
+    "section": "use_in_specific_populations",
+    "score": 21.2381
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0090",
+    "section": "warnings_and_cautions",
+    "score": 21.0715
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0347",
+    "section": "boxed_warning",
+    "score": 21.0244
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0183",
+    "section": "pregnancy",
+    "score": 21.004
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0076",
+    "section": "use_in_specific_populations",
+    "score": 20.9677
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0179",
+    "section": "warnings_and_cautions",
+    "score": 20.884
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0348",
+    "section": "use_in_specific_populations",
+    "score": 20.8058
+   }
+  ],
+  "Q06": [
+   {
+    "rank": 1,
+    "code": "DRUG-0162",
+    "section": "drug_interactions",
+    "score": 23.9991
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-1262",
+    "section": "drug_interactions",
+    "score": 21.7462
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0242",
+    "section": "drug_interactions",
+    "score": 20.7759
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0037",
+    "section": "drug_interactions",
+    "score": 20.5814
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0080",
+    "section": "drug_interactions",
+    "score": 20.5282
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0211",
+    "section": "boxed_warning",
+    "score": 20.3941
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0242",
+    "section": "contraindications",
+    "score": 20.3172
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0047",
+    "section": "boxed_warning",
+    "score": 19.7917
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0060",
+    "section": "boxed_warning",
+    "score": 19.7405
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0313",
+    "section": "contraindications",
+    "score": 19.6288
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0299",
+    "section": "contraindications",
+    "score": 19.5495
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0192",
+    "section": "pregnancy",
+    "score": 19.2758
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0212",
+    "section": "pregnancy",
+    "score": 19.2629
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0040",
+    "section": "drug_interactions",
+    "score": 19.1309
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0075",
+    "section": "boxed_warning",
+    "score": 19.1217
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0077",
+    "section": "boxed_warning",
+    "score": 19.0803
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0047",
+    "section": "drug_interactions",
+    "score": 18.8041
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0134",
+    "section": "drug_interactions",
+    "score": 18.7657
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0181",
+    "section": "contraindications",
+    "score": 18.7201
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0001",
+    "section": "drug_interactions",
+    "score": 18.6688
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0107",
+    "section": "drug_interactions",
+    "score": 18.6115
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0048",
+    "section": "boxed_warning",
+    "score": 18.551
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0043",
+    "section": "drug_interactions",
+    "score": 18.503
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0234",
+    "section": "drug_interactions",
+    "score": 18.315
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0007",
+    "section": "drug_interactions",
+    "score": 17.9188
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0288",
+    "section": "drug_interactions",
+    "score": 17.7578
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0292",
+    "section": "drug_interactions",
+    "score": 17.7477
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0144",
+    "section": "drug_interactions",
+    "score": 17.649
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0341",
+    "section": "drug_interactions",
+    "score": 17.4312
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0015",
+    "section": "drug_interactions",
+    "score": 17.3569
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0221",
+    "section": "drug_interactions",
+    "score": 17.3059
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0005",
+    "section": "drug_interactions",
+    "score": 17.257
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0052",
+    "section": "drug_interactions",
+    "score": 17.1417
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0021",
+    "section": "drug_interactions",
+    "score": 17.1165
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0005",
+    "section": "drug_interactions",
+    "score": 16.9787
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0217",
+    "section": "drug_interactions",
+    "score": 16.9523
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0178",
+    "section": "drug_interactions",
+    "score": 16.829
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0007",
+    "section": "drug_interactions",
+    "score": 16.7921
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0282",
+    "section": "warnings_and_cautions",
+    "score": 16.6565
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0275",
+    "section": "warnings_and_cautions",
+    "score": 16.6514
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-1266",
+    "section": "drug_interactions",
+    "score": 16.516
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0060",
+    "section": "warnings",
+    "score": 16.5027
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0026",
+    "section": "drug_interactions",
+    "score": 16.4992
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0108",
+    "section": "contraindications",
+    "score": 16.4447
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0237",
+    "section": "contraindications",
+    "score": 16.3137
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0043",
+    "section": "warnings_and_cautions",
+    "score": 16.3055
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0880",
+    "section": "do_not_use",
+    "score": 16.2705
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0005",
+    "section": "drug_interactions",
+    "score": 16.2467
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0244",
+    "section": "drug_interactions",
+    "score": 16.2299
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0350",
+    "section": "drug_interactions",
+    "score": 16.1758
+   }
+  ],
+  "Q07": [
+   {
+    "rank": 1,
+    "code": "DRUG-0095",
+    "section": "use_in_specific_populations",
+    "score": 23.6358
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0288",
+    "section": "pregnancy",
+    "score": 23.4368
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0138",
+    "section": "use_in_specific_populations",
+    "score": 22.7213
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0318",
+    "section": "use_in_specific_populations",
+    "score": 21.3104
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0270",
+    "section": "use_in_specific_populations",
+    "score": 21.0495
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0318",
+    "section": "pregnancy",
+    "score": 20.5998
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0270",
+    "section": "pregnancy",
+    "score": 19.7535
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0355",
+    "section": "pregnancy",
+    "score": 19.5517
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0369",
+    "section": "use_in_specific_populations",
+    "score": 19.1575
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0369",
+    "section": "pregnancy",
+    "score": 18.9262
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0162",
+    "section": "drug_interactions",
+    "score": 18.8344
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0025",
+    "section": "pregnancy",
+    "score": 18.7955
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0095",
+    "section": "pregnancy",
+    "score": 18.6526
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0355",
+    "section": "use_in_specific_populations",
+    "score": 18.637
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0121",
+    "section": "use_in_specific_populations",
+    "score": 18.6149
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0150",
+    "section": "use_in_specific_populations",
+    "score": 18.4985
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0411",
+    "section": "use_in_specific_populations",
+    "score": 18.4018
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0277",
+    "section": "use_in_specific_populations",
+    "score": 18.2713
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0411",
+    "section": "pregnancy",
+    "score": 18.2314
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0222",
+    "section": "use_in_specific_populations",
+    "score": 18.2153
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0277",
+    "section": "pregnancy",
+    "score": 18.1888
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0387",
+    "section": "warnings_and_cautions",
+    "score": 18.162
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0183",
+    "section": "pregnancy",
+    "score": 18.1498
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0103",
+    "section": "use_in_specific_populations",
+    "score": 18.1188
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0250",
+    "section": "pregnancy",
+    "score": 18.0866
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0103",
+    "section": "pregnancy",
+    "score": 18.067
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0314",
+    "section": "drug_interactions",
+    "score": 18.0144
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0308",
+    "section": "pregnancy",
+    "score": 17.9882
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0293",
+    "section": "use_in_specific_populations",
+    "score": 17.9098
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0246",
+    "section": "warnings_and_cautions",
+    "score": 17.7947
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0297",
+    "section": "pregnancy",
+    "score": 17.7046
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0002",
+    "section": "pregnancy",
+    "score": 17.6208
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0114",
+    "section": "use_in_specific_populations",
+    "score": 17.5609
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0044",
+    "section": "pregnancy",
+    "score": 17.4798
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0244",
+    "section": "use_in_specific_populations",
+    "score": 17.473
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0249",
+    "section": "use_in_specific_populations",
+    "score": 17.4614
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0256",
+    "section": "use_in_specific_populations",
+    "score": 17.4468
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0027",
+    "section": "use_in_specific_populations",
+    "score": 17.4317
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0349",
+    "section": "use_in_specific_populations",
+    "score": 17.4209
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0232",
+    "section": "use_in_specific_populations",
+    "score": 17.417
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0240",
+    "section": "use_in_specific_populations",
+    "score": 17.3896
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0229",
+    "section": "use_in_specific_populations",
+    "score": 17.3851
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0308",
+    "section": "use_in_specific_populations",
+    "score": 17.3323
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0256",
+    "section": "pregnancy",
+    "score": 17.3028
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0256",
+    "section": "pregnancy",
+    "score": 17.2345
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0248",
+    "section": "pregnancy",
+    "score": 17.2324
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0007",
+    "section": "pregnancy",
+    "score": 17.2197
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0012",
+    "section": "pregnancy",
+    "score": 17.1934
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0065",
+    "section": "pregnancy",
+    "score": 17.1711
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0259",
+    "section": "use_in_specific_populations",
+    "score": 17.1169
+   }
+  ],
+  "Q08": [
+   {
+    "rank": 1,
+    "code": "DRUG-0095",
+    "section": "use_in_specific_populations",
+    "score": 22.8172
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0138",
+    "section": "use_in_specific_populations",
+    "score": 20.8011
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0318",
+    "section": "pregnancy",
+    "score": 19.6177
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0328",
+    "section": "contraindications",
+    "score": 19.4491
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0075",
+    "section": "boxed_warning",
+    "score": 19.4261
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0339",
+    "section": "warnings_and_cautions",
+    "score": 19.1027
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 18.93
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0168",
+    "section": "warnings_and_cautions",
+    "score": 18.417
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0356",
+    "section": "drug_interactions",
+    "score": 18.1812
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0328",
+    "section": "boxed_warning",
+    "score": 18.0989
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0373",
+    "section": "contraindications",
+    "score": 17.862
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0374",
+    "section": "warnings_and_cautions",
+    "score": 17.7421
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0262",
+    "section": "boxed_warning",
+    "score": 17.6766
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0116",
+    "section": "boxed_warning",
+    "score": 17.5605
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0169",
+    "section": "warnings_and_cautions",
+    "score": 17.5288
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0259",
+    "section": "warnings_and_cautions",
+    "score": 17.5101
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0153",
+    "section": "warnings_and_cautions",
+    "score": 17.4364
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0411",
+    "section": "pregnancy",
+    "score": 17.389
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0318",
+    "section": "use_in_specific_populations",
+    "score": 17.3476
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0270",
+    "section": "pregnancy",
+    "score": 17.3381
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0288",
+    "section": "pregnancy",
+    "score": 17.3087
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0373",
+    "section": "boxed_warning",
+    "score": 17.2255
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0224",
+    "section": "warnings",
+    "score": 17.0718
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0228",
+    "section": "warnings",
+    "score": 17.0718
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 17.0067
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0292",
+    "section": "boxed_warning",
+    "score": 16.9643
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0116",
+    "section": "contraindications",
+    "score": 16.8641
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0013",
+    "section": "boxed_warning",
+    "score": 16.8375
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0358",
+    "section": "warnings_and_cautions",
+    "score": 16.7965
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0101",
+    "section": "warnings",
+    "score": 16.7742
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0259",
+    "section": "use_in_specific_populations",
+    "score": 16.699
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0099",
+    "section": "boxed_warning",
+    "score": 16.6858
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0402",
+    "section": "warnings_and_cautions",
+    "score": 16.6791
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0035",
+    "section": "boxed_warning",
+    "score": 16.6691
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0132",
+    "section": "boxed_warning",
+    "score": 16.6633
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0169",
+    "section": "boxed_warning",
+    "score": 16.6614
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0018",
+    "section": "boxed_warning",
+    "score": 16.6542
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0034",
+    "section": "boxed_warning",
+    "score": 16.6542
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0061",
+    "section": "boxed_warning",
+    "score": 16.6542
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0070",
+    "section": "boxed_warning",
+    "score": 16.6542
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0241",
+    "section": "boxed_warning",
+    "score": 16.6506
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0049",
+    "section": "boxed_warning",
+    "score": 16.645
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0096",
+    "section": "boxed_warning",
+    "score": 16.636
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0109",
+    "section": "boxed_warning",
+    "score": 16.636
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0111",
+    "section": "boxed_warning",
+    "score": 16.636
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0054",
+    "section": "boxed_warning",
+    "score": 16.6269
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0138",
+    "section": "warnings_and_cautions",
+    "score": 16.6232
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0016",
+    "section": "boxed_warning",
+    "score": 16.6087
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0066",
+    "section": "boxed_warning",
+    "score": 16.5907
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0067",
+    "section": "boxed_warning",
+    "score": 16.5907
+   }
+  ],
+  "Q09": [
+   {
+    "rank": 1,
+    "code": "DRUG-0030",
+    "section": "warnings_and_cautions",
+    "score": 30.1031
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0040",
+    "section": "warnings_and_cautions",
+    "score": 29.4435
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0292",
+    "section": "warnings_and_cautions",
+    "score": 28.8293
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0030",
+    "section": "warnings_and_cautions",
+    "score": 28.67
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0301",
+    "section": "warnings_and_cautions",
+    "score": 27.7457
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0168",
+    "section": "warnings_and_cautions",
+    "score": 26.7712
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0090",
+    "section": "warnings_and_cautions",
+    "score": 26.4567
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0320",
+    "section": "use_in_specific_populations",
+    "score": 26.095
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0036",
+    "section": "warnings_and_cautions",
+    "score": 25.9862
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0341",
+    "section": "warnings",
+    "score": 25.981
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0262",
+    "section": "warnings_and_cautions",
+    "score": 25.7078
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0046",
+    "section": "warnings",
+    "score": 25.5543
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0018",
+    "section": "warnings_and_cautions",
+    "score": 25.4413
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0157",
+    "section": "warnings_and_cautions",
+    "score": 25.117
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0097",
+    "section": "warnings_and_cautions",
+    "score": 25.1141
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0242",
+    "section": "warnings_and_cautions",
+    "score": 25.0877
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0059",
+    "section": "warnings_and_cautions",
+    "score": 24.8729
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0061",
+    "section": "warnings_and_cautions",
+    "score": 24.8538
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0020",
+    "section": "warnings_and_cautions",
+    "score": 24.8243
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0224",
+    "section": "boxed_warning",
+    "score": 24.7295
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0228",
+    "section": "boxed_warning",
+    "score": 24.7169
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0150",
+    "section": "warnings_and_cautions",
+    "score": 24.4503
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0055",
+    "section": "warnings_and_cautions",
+    "score": 24.3684
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0044",
+    "section": "warnings_and_cautions",
+    "score": 24.3426
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 24.1228
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0350",
+    "section": "drug_interactions",
+    "score": 23.8837
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0388",
+    "section": "warnings",
+    "score": 23.8813
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0317",
+    "section": "warnings",
+    "score": 23.789
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0353",
+    "section": "warnings",
+    "score": 23.5769
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0424",
+    "section": "warnings",
+    "score": 23.5724
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0106",
+    "section": "warnings",
+    "score": 23.4499
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0359",
+    "section": "warnings",
+    "score": 23.1877
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0224",
+    "section": "warnings",
+    "score": 23.0137
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0101",
+    "section": "warnings",
+    "score": 22.9796
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0228",
+    "section": "warnings",
+    "score": 22.9666
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0342",
+    "section": "warnings_and_cautions",
+    "score": 22.8059
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0423",
+    "section": "warnings",
+    "score": 22.7899
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0114",
+    "section": "warnings_and_cautions",
+    "score": 22.6648
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0018",
+    "section": "warnings_and_cautions",
+    "score": 22.6514
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0288",
+    "section": "warnings",
+    "score": 22.6283
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0046",
+    "section": "warnings",
+    "score": 22.5412
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0241",
+    "section": "warnings_and_cautions",
+    "score": 22.4939
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0307",
+    "section": "warnings_and_cautions",
+    "score": 22.4503
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0005",
+    "section": "pregnancy",
+    "score": 22.2174
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0052",
+    "section": "drug_interactions",
+    "score": 22.0786
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0066",
+    "section": "warnings_and_cautions",
+    "score": 21.9664
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0067",
+    "section": "warnings_and_cautions",
+    "score": 21.9664
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0069",
+    "section": "warnings_and_cautions",
+    "score": 21.9508
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0011",
+    "section": "warnings_and_cautions",
+    "score": 21.9489
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0016",
+    "section": "warnings_and_cautions",
+    "score": 21.9459
+   }
+  ],
+  "Q10": [
+   {
+    "rank": 1,
+    "code": "DRUG-0040",
+    "section": "warnings_and_cautions",
+    "score": 24.6583
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0090",
+    "section": "warnings_and_cautions",
+    "score": 23.57
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0183",
+    "section": "use_in_specific_populations",
+    "score": 22.749
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0168",
+    "section": "warnings_and_cautions",
+    "score": 22.6711
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0262",
+    "section": "warnings_and_cautions",
+    "score": 22.6443
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0121",
+    "section": "warnings_and_cautions",
+    "score": 21.9711
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0059",
+    "section": "warnings_and_cautions",
+    "score": 21.5039
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0018",
+    "section": "warnings_and_cautions",
+    "score": 20.5349
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 20.4555
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0046",
+    "section": "warnings",
+    "score": 20.4485
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0292",
+    "section": "warnings_and_cautions",
+    "score": 20.2133
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0020",
+    "section": "use_in_specific_populations",
+    "score": 20.0985
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0114",
+    "section": "use_in_specific_populations",
+    "score": 19.7331
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0020",
+    "section": "warnings_and_cautions",
+    "score": 19.7127
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0270",
+    "section": "warnings_and_cautions",
+    "score": 19.6845
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0285",
+    "section": "use_in_specific_populations",
+    "score": 19.6561
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0044",
+    "section": "use_in_specific_populations",
+    "score": 19.5324
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 19.3652
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0320",
+    "section": "use_in_specific_populations",
+    "score": 19.27
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0062",
+    "section": "use_in_specific_populations",
+    "score": 19.0512
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0030",
+    "section": "warnings_and_cautions",
+    "score": 18.9607
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0055",
+    "section": "use_in_specific_populations",
+    "score": 18.7733
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0044",
+    "section": "warnings_and_cautions",
+    "score": 18.7537
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0036",
+    "section": "boxed_warning",
+    "score": 18.7483
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0093",
+    "section": "warnings_and_cautions",
+    "score": 18.6104
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0068",
+    "section": "use_in_specific_populations",
+    "score": 18.5914
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0277",
+    "section": "warnings_and_cautions",
+    "score": 18.5825
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0134",
+    "section": "use_in_specific_populations",
+    "score": 18.5821
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0215",
+    "section": "warnings",
+    "score": 18.453
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0123",
+    "section": "use_in_specific_populations",
+    "score": 18.4483
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0046",
+    "section": "warnings",
+    "score": 18.4205
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0011",
+    "section": "warnings_and_cautions",
+    "score": 18.3044
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0315",
+    "section": "warnings_and_cautions",
+    "score": 18.2845
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0244",
+    "section": "use_in_specific_populations",
+    "score": 18.2547
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0035",
+    "section": "use_in_specific_populations",
+    "score": 18.2247
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0132",
+    "section": "use_in_specific_populations",
+    "score": 18.0675
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0036",
+    "section": "warnings_and_cautions",
+    "score": 18.0199
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0030",
+    "section": "warnings_and_cautions",
+    "score": 18.0059
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0018",
+    "section": "use_in_specific_populations",
+    "score": 17.9731
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0109",
+    "section": "use_in_specific_populations",
+    "score": 17.9172
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0018",
+    "section": "warnings_and_cautions",
+    "score": 17.879
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0002",
+    "section": "warnings_and_cautions",
+    "score": 17.7903
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0377",
+    "section": "boxed_warning",
+    "score": 17.7599
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0157",
+    "section": "warnings_and_cautions",
+    "score": 17.6885
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0059",
+    "section": "use_in_specific_populations",
+    "score": 17.6001
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0061",
+    "section": "warnings_and_cautions",
+    "score": 17.5999
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0253",
+    "section": "use_in_specific_populations",
+    "score": 17.5736
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0158",
+    "section": "warnings_and_cautions",
+    "score": 17.4739
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0115",
+    "section": "use_in_specific_populations",
+    "score": 17.297
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0055",
+    "section": "warnings_and_cautions",
+    "score": 17.2614
+   }
+  ],
+  "Q11": [
+   {
+    "rank": 1,
+    "code": "DRUG-0393",
+    "section": "boxed_warning",
+    "score": 34.6199
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0190",
+    "section": "boxed_warning",
+    "score": 34.3709
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0328",
+    "section": "contraindications",
+    "score": 33.0772
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0019",
+    "section": "boxed_warning",
+    "score": 32.7552
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0132",
+    "section": "boxed_warning",
+    "score": 32.2025
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0018",
+    "section": "boxed_warning",
+    "score": 32.1839
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0034",
+    "section": "boxed_warning",
+    "score": 32.1839
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0061",
+    "section": "boxed_warning",
+    "score": 32.1839
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0070",
+    "section": "boxed_warning",
+    "score": 32.1839
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0099",
+    "section": "boxed_warning",
+    "score": 32.1709
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0035",
+    "section": "boxed_warning",
+    "score": 32.1704
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0049",
+    "section": "boxed_warning",
+    "score": 32.1653
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0096",
+    "section": "boxed_warning",
+    "score": 32.1468
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0109",
+    "section": "boxed_warning",
+    "score": 32.1468
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0111",
+    "section": "boxed_warning",
+    "score": 32.1468
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0054",
+    "section": "boxed_warning",
+    "score": 32.1282
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0016",
+    "section": "boxed_warning",
+    "score": 32.0924
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0091",
+    "section": "boxed_warning",
+    "score": 32.0849
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0066",
+    "section": "boxed_warning",
+    "score": 32.0555
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0067",
+    "section": "boxed_warning",
+    "score": 32.0555
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0069",
+    "section": "boxed_warning",
+    "score": 32.0555
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0292",
+    "section": "boxed_warning",
+    "score": 32.0403
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0055",
+    "section": "boxed_warning",
+    "score": 32.0359
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0113",
+    "section": "boxed_warning",
+    "score": 31.9891
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0353",
+    "section": "boxed_warning",
+    "score": 31.8532
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0424",
+    "section": "boxed_warning",
+    "score": 31.698
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0009",
+    "section": "boxed_warning",
+    "score": 31.674
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0010",
+    "section": "boxed_warning",
+    "score": 31.674
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0420",
+    "section": "boxed_warning",
+    "score": 31.5986
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0300",
+    "section": "boxed_warning",
+    "score": 31.559
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0106",
+    "section": "boxed_warning",
+    "score": 31.5022
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0233",
+    "section": "boxed_warning",
+    "score": 31.1368
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0201",
+    "section": "contraindications",
+    "score": 30.8353
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0380",
+    "section": "contraindications",
+    "score": 30.8353
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0258",
+    "section": "boxed_warning",
+    "score": 30.6133
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0032",
+    "section": "boxed_warning",
+    "score": 29.7696
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0337",
+    "section": "boxed_warning",
+    "score": 29.6663
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0384",
+    "section": "boxed_warning",
+    "score": 29.5454
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0026",
+    "section": "boxed_warning",
+    "score": 29.2498
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0297",
+    "section": "boxed_warning",
+    "score": 29.2413
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0422",
+    "section": "boxed_warning",
+    "score": 29.2413
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0413",
+    "section": "boxed_warning",
+    "score": 29.2031
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0209",
+    "section": "boxed_warning",
+    "score": 29.1995
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0310",
+    "section": "boxed_warning",
+    "score": 29.1973
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0256",
+    "section": "boxed_warning",
+    "score": 29.1949
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0403",
+    "section": "boxed_warning",
+    "score": 29.1949
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0128",
+    "section": "boxed_warning",
+    "score": 29.1592
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0130",
+    "section": "boxed_warning",
+    "score": 29.1592
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0381",
+    "section": "boxed_warning",
+    "score": 29.1355
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0246",
+    "section": "boxed_warning",
+    "score": 29.132
+   }
+  ],
+  "Q12": [
+   {
+    "rank": 1,
+    "code": "DRUG-0155",
+    "section": "use_in_specific_populations",
+    "score": 24.8149
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0405",
+    "section": "use_in_specific_populations",
+    "score": 23.4056
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0318",
+    "section": "use_in_specific_populations",
+    "score": 22.8078
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0231",
+    "section": "use_in_specific_populations",
+    "score": 21.3286
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0216",
+    "section": "use_in_specific_populations",
+    "score": 21.0839
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0223",
+    "section": "use_in_specific_populations",
+    "score": 21.0793
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0127",
+    "section": "use_in_specific_populations",
+    "score": 21.0508
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0366",
+    "section": "use_in_specific_populations",
+    "score": 20.683
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0415",
+    "section": "use_in_specific_populations",
+    "score": 20.2825
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0247",
+    "section": "use_in_specific_populations",
+    "score": 19.5525
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0289",
+    "section": "use_in_specific_populations",
+    "score": 19.5297
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0222",
+    "section": "use_in_specific_populations",
+    "score": 19.4557
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0128",
+    "section": "use_in_specific_populations",
+    "score": 19.238
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0104",
+    "section": "use_in_specific_populations",
+    "score": 19.1936
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0156",
+    "section": "use_in_specific_populations",
+    "score": 19.1775
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0130",
+    "section": "use_in_specific_populations",
+    "score": 19.1498
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0080",
+    "section": "use_in_specific_populations",
+    "score": 19.1412
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0100",
+    "section": "use_in_specific_populations",
+    "score": 19.0784
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0370",
+    "section": "warnings_and_cautions",
+    "score": 18.9327
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0213",
+    "section": "warnings",
+    "score": 18.8407
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0150",
+    "section": "use_in_specific_populations",
+    "score": 18.8071
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0024",
+    "section": "use_in_specific_populations",
+    "score": 18.7108
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0075",
+    "section": "boxed_warning",
+    "score": 18.6507
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0084",
+    "section": "use_in_specific_populations",
+    "score": 18.6457
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0288",
+    "section": "pregnancy",
+    "score": 18.6216
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0220",
+    "section": "warnings_and_cautions",
+    "score": 18.5528
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0098",
+    "section": "use_in_specific_populations",
+    "score": 18.5422
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0007",
+    "section": "use_in_specific_populations",
+    "score": 18.5009
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0003",
+    "section": "use_in_specific_populations",
+    "score": 18.4976
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0411",
+    "section": "use_in_specific_populations",
+    "score": 18.4469
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0003",
+    "section": "boxed_warning",
+    "score": 18.4429
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0011",
+    "section": "warnings_and_cautions",
+    "score": 18.3938
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0138",
+    "section": "warnings_and_cautions",
+    "score": 18.341
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0213",
+    "section": "boxed_warning",
+    "score": 18.3191
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0017",
+    "section": "boxed_warning",
+    "score": 18.2721
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0106",
+    "section": "warnings_and_cautions",
+    "score": 18.2485
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0270",
+    "section": "use_in_specific_populations",
+    "score": 18.2178
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0005",
+    "section": "boxed_warning",
+    "score": 18.1709
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0008",
+    "section": "use_in_specific_populations",
+    "score": 18.1475
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 18.1454
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0178",
+    "section": "warnings",
+    "score": 17.9762
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0095",
+    "section": "use_in_specific_populations",
+    "score": 17.9647
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0152",
+    "section": "drug_interactions",
+    "score": 17.8765
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0151",
+    "section": "use_in_specific_populations",
+    "score": 17.8097
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0105",
+    "section": "use_in_specific_populations",
+    "score": 17.7329
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0071",
+    "section": "use_in_specific_populations",
+    "score": 17.6916
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0012",
+    "section": "warnings_and_cautions",
+    "score": 17.6758
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0151",
+    "section": "warnings_and_cautions",
+    "score": 17.6138
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0102",
+    "section": "use_in_specific_populations",
+    "score": 17.5885
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0055",
+    "section": "use_in_specific_populations",
+    "score": 17.5659
+   }
+  ],
+  "Q13": [
+   {
+    "rank": 1,
+    "code": "DRUG-0288",
+    "section": "pregnancy",
+    "score": 21.922
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0301",
+    "section": "warnings_and_cautions",
+    "score": 20.9006
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0168",
+    "section": "warnings_and_cautions",
+    "score": 20.4831
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0114",
+    "section": "use_in_specific_populations",
+    "score": 20.268
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0040",
+    "section": "warnings_and_cautions",
+    "score": 19.8693
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0339",
+    "section": "warnings_and_cautions",
+    "score": 19.7342
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0007",
+    "section": "warnings_and_cautions",
+    "score": 19.7218
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0292",
+    "section": "warnings_and_cautions",
+    "score": 19.5137
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0246",
+    "section": "warnings_and_cautions",
+    "score": 19.3921
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0224",
+    "section": "warnings",
+    "score": 19.2152
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0270",
+    "section": "warnings_and_cautions",
+    "score": 19.1936
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0101",
+    "section": "warnings",
+    "score": 19.1725
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0213",
+    "section": "warnings",
+    "score": 19.1724
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0228",
+    "section": "warnings",
+    "score": 19.1681
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-0101",
+    "section": "warnings",
+    "score": 18.8735
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0288",
+    "section": "warnings",
+    "score": 18.7654
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0157",
+    "section": "warnings_and_cautions",
+    "score": 18.6891
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0414",
+    "section": "warnings",
+    "score": 18.4801
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0411",
+    "section": "warnings_and_cautions",
+    "score": 18.4586
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0030",
+    "section": "warnings_and_cautions",
+    "score": 18.3219
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0046",
+    "section": "warnings",
+    "score": 18.103
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0224",
+    "section": "boxed_warning",
+    "score": 18.0377
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0228",
+    "section": "boxed_warning",
+    "score": 18.0287
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0090",
+    "section": "warnings_and_cautions",
+    "score": 17.9942
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0080",
+    "section": "warnings_and_cautions",
+    "score": 17.9067
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0387",
+    "section": "warnings_and_cautions",
+    "score": 17.8913
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0155",
+    "section": "use_in_specific_populations",
+    "score": 17.8459
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0018",
+    "section": "warnings_and_cautions",
+    "score": 17.8129
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0241",
+    "section": "warnings_and_cautions",
+    "score": 17.7924
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0061",
+    "section": "warnings_and_cautions",
+    "score": 17.7396
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0268",
+    "section": "warnings_and_cautions",
+    "score": 17.739
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0036",
+    "section": "warnings_and_cautions",
+    "score": 17.7122
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0323",
+    "section": "pregnancy",
+    "score": 17.6824
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0095",
+    "section": "use_in_specific_populations",
+    "score": 17.6508
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0244",
+    "section": "use_in_specific_populations",
+    "score": 17.606
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0320",
+    "section": "use_in_specific_populations",
+    "score": 17.5852
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0148",
+    "section": "warnings_and_cautions",
+    "score": 17.573
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0350",
+    "section": "drug_interactions",
+    "score": 17.5583
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0353",
+    "section": "warnings",
+    "score": 17.5494
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0134",
+    "section": "use_in_specific_populations",
+    "score": 17.5481
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0424",
+    "section": "warnings",
+    "score": 17.5322
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0211",
+    "section": "warnings_and_cautions",
+    "score": 17.513
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0106",
+    "section": "warnings",
+    "score": 17.4457
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0149",
+    "section": "boxed_warning",
+    "score": 17.4312
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0137",
+    "section": "warnings_and_cautions",
+    "score": 17.4057
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0035",
+    "section": "use_in_specific_populations",
+    "score": 17.3759
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0317",
+    "section": "warnings",
+    "score": 17.372
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0341",
+    "section": "warnings",
+    "score": 17.3575
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0411",
+    "section": "pregnancy",
+    "score": 17.3168
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0183",
+    "section": "use_in_specific_populations",
+    "score": 17.3128
+   }
+  ],
+  "Q14": [
+   {
+    "rank": 1,
+    "code": "DRUG-0213",
+    "section": "boxed_warning",
+    "score": 18.3204
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0262",
+    "section": "warnings_and_cautions",
+    "score": 16.2118
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0059",
+    "section": "warnings_and_cautions",
+    "score": 15.6194
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0292",
+    "section": "warnings_and_cautions",
+    "score": 15.4291
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0090",
+    "section": "warnings_and_cautions",
+    "score": 15.3567
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0833",
+    "section": "do_not_use",
+    "score": 15.2684
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0137",
+    "section": "warnings_and_cautions",
+    "score": 15.1246
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0106",
+    "section": "warnings_and_cautions",
+    "score": 15.1232
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0342",
+    "section": "warnings_and_cautions",
+    "score": 15.0664
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0371",
+    "section": "use_in_specific_populations",
+    "score": 14.972
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0040",
+    "section": "warnings_and_cautions",
+    "score": 14.8995
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0044",
+    "section": "use_in_specific_populations",
+    "score": 14.837
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0171",
+    "section": "use_in_specific_populations",
+    "score": 14.8076
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0026",
+    "section": "drug_interactions",
+    "score": 14.6695
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-1266",
+    "section": "drug_interactions",
+    "score": 14.6413
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0020",
+    "section": "use_in_specific_populations",
+    "score": 14.5708
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0121",
+    "section": "warnings_and_cautions",
+    "score": 14.5
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0314",
+    "section": "pregnancy",
+    "score": 14.461
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0314",
+    "section": "drug_interactions",
+    "score": 14.3991
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0002",
+    "section": "use_in_specific_populations",
+    "score": 14.2755
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0168",
+    "section": "warnings_and_cautions",
+    "score": 14.262
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-0153",
+    "section": "use_in_specific_populations",
+    "score": 14.1483
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0231",
+    "section": "use_in_specific_populations",
+    "score": 14.1458
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0411",
+    "section": "warnings_and_cautions",
+    "score": 14.1298
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0041",
+    "section": "warnings_and_cautions",
+    "score": 14.0624
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0114",
+    "section": "use_in_specific_populations",
+    "score": 14.0359
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0216",
+    "section": "use_in_specific_populations",
+    "score": 13.9707
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0223",
+    "section": "use_in_specific_populations",
+    "score": 13.9673
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0270",
+    "section": "warnings_and_cautions",
+    "score": 13.9312
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0423",
+    "section": "drug_interactions",
+    "score": 13.9297
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0364",
+    "section": "drug_interactions",
+    "score": 13.7208
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0320",
+    "section": "use_in_specific_populations",
+    "score": 13.7138
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0308",
+    "section": "use_in_specific_populations",
+    "score": 13.7018
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0068",
+    "section": "use_in_specific_populations",
+    "score": 13.6993
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0215",
+    "section": "drug_interactions",
+    "score": 13.6746
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0388",
+    "section": "drug_interactions",
+    "score": 13.6449
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0368",
+    "section": "warnings",
+    "score": 13.6237
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0189",
+    "section": "use_in_specific_populations",
+    "score": 13.5972
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0146",
+    "section": "pregnancy",
+    "score": 13.5879
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0407",
+    "section": "drug_interactions",
+    "score": 13.5857
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0062",
+    "section": "use_in_specific_populations",
+    "score": 13.5841
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0093",
+    "section": "warnings_and_cautions",
+    "score": 13.5705
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0350",
+    "section": "drug_interactions",
+    "score": 13.5067
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0207",
+    "section": "use_in_specific_populations",
+    "score": 13.3855
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0021",
+    "section": "use_in_specific_populations",
+    "score": 13.3568
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0122",
+    "section": "use_in_specific_populations",
+    "score": 13.2908
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0115",
+    "section": "use_in_specific_populations",
+    "score": 13.2903
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0280",
+    "section": "pregnancy",
+    "score": 13.2727
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0214",
+    "section": "warnings_and_cautions",
+    "score": 13.249
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0015",
+    "section": "use_in_specific_populations",
+    "score": 13.2445
+   }
+  ],
+  "Q15": [
+   {
+    "rank": 1,
+    "code": "DRUG-0222",
+    "section": "pregnancy",
+    "score": 20.256
+   },
+   {
+    "rank": 2,
+    "code": "DRUG-0025",
+    "section": "warnings_and_cautions",
+    "score": 19.2175
+   },
+   {
+    "rank": 3,
+    "code": "DRUG-0286",
+    "section": "pregnancy",
+    "score": 18.4105
+   },
+   {
+    "rank": 4,
+    "code": "DRUG-0118",
+    "section": "use_in_specific_populations",
+    "score": 18.375
+   },
+   {
+    "rank": 5,
+    "code": "DRUG-0325",
+    "section": "warnings",
+    "score": 18.369
+   },
+   {
+    "rank": 6,
+    "code": "DRUG-0183",
+    "section": "warnings_and_cautions",
+    "score": 18.3
+   },
+   {
+    "rank": 7,
+    "code": "DRUG-0314",
+    "section": "warnings",
+    "score": 18.1852
+   },
+   {
+    "rank": 8,
+    "code": "DRUG-0249",
+    "section": "warnings_and_cautions",
+    "score": 17.9871
+   },
+   {
+    "rank": 9,
+    "code": "DRUG-0118",
+    "section": "warnings_and_cautions",
+    "score": 17.9132
+   },
+   {
+    "rank": 10,
+    "code": "DRUG-0030",
+    "section": "warnings_and_cautions",
+    "score": 17.7549
+   },
+   {
+    "rank": 11,
+    "code": "DRUG-0841",
+    "section": "warnings_and_cautions",
+    "score": 17.7424
+   },
+   {
+    "rank": 12,
+    "code": "DRUG-0025",
+    "section": "warnings_and_cautions",
+    "score": 17.7289
+   },
+   {
+    "rank": 13,
+    "code": "DRUG-0120",
+    "section": "warnings_and_cautions",
+    "score": 17.6371
+   },
+   {
+    "rank": 14,
+    "code": "DRUG-0377",
+    "section": "warnings",
+    "score": 17.5788
+   },
+   {
+    "rank": 15,
+    "code": "DRUG-1264",
+    "section": "pregnancy",
+    "score": 17.5014
+   },
+   {
+    "rank": 16,
+    "code": "DRUG-0172",
+    "section": "drug_interactions",
+    "score": 17.4851
+   },
+   {
+    "rank": 17,
+    "code": "DRUG-0250",
+    "section": "warnings_and_cautions",
+    "score": 17.4512
+   },
+   {
+    "rank": 18,
+    "code": "DRUG-0154",
+    "section": "pregnancy",
+    "score": 17.4317
+   },
+   {
+    "rank": 19,
+    "code": "DRUG-0005",
+    "section": "warnings_and_cautions",
+    "score": 17.3688
+   },
+   {
+    "rank": 20,
+    "code": "DRUG-0345",
+    "section": "warnings",
+    "score": 17.3269
+   },
+   {
+    "rank": 21,
+    "code": "DRUG-0261",
+    "section": "warnings",
+    "score": 17.0721
+   },
+   {
+    "rank": 22,
+    "code": "DRUG-1264",
+    "section": "use_in_specific_populations",
+    "score": 16.9618
+   },
+   {
+    "rank": 23,
+    "code": "DRUG-0414",
+    "section": "pregnancy",
+    "score": 16.9535
+   },
+   {
+    "rank": 24,
+    "code": "DRUG-0241",
+    "section": "warnings_and_cautions",
+    "score": 16.816
+   },
+   {
+    "rank": 25,
+    "code": "DRUG-0308",
+    "section": "warnings_and_cautions",
+    "score": 16.751
+   },
+   {
+    "rank": 26,
+    "code": "DRUG-0213",
+    "section": "boxed_warning",
+    "score": 16.6513
+   },
+   {
+    "rank": 27,
+    "code": "DRUG-0190",
+    "section": "warnings_and_cautions",
+    "score": 16.5162
+   },
+   {
+    "rank": 28,
+    "code": "DRUG-0222",
+    "section": "use_in_specific_populations",
+    "score": 16.467
+   },
+   {
+    "rank": 29,
+    "code": "DRUG-0246",
+    "section": "pregnancy",
+    "score": 16.3058
+   },
+   {
+    "rank": 30,
+    "code": "DRUG-0168",
+    "section": "warnings_and_cautions",
+    "score": 16.2613
+   },
+   {
+    "rank": 31,
+    "code": "DRUG-0025",
+    "section": "warnings_and_cautions",
+    "score": 16.2546
+   },
+   {
+    "rank": 32,
+    "code": "DRUG-0041",
+    "section": "drug_interactions",
+    "score": 16.2524
+   },
+   {
+    "rank": 33,
+    "code": "DRUG-0039",
+    "section": "drug_interactions",
+    "score": 16.2354
+   },
+   {
+    "rank": 34,
+    "code": "DRUG-0016",
+    "section": "pregnancy",
+    "score": 16.1891
+   },
+   {
+    "rank": 35,
+    "code": "DRUG-0253",
+    "section": "warnings_and_cautions",
+    "score": 16.1627
+   },
+   {
+    "rank": 36,
+    "code": "DRUG-0215",
+    "section": "warnings",
+    "score": 16.082
+   },
+   {
+    "rank": 37,
+    "code": "DRUG-0073",
+    "section": "pregnancy",
+    "score": 16.0784
+   },
+   {
+    "rank": 38,
+    "code": "DRUG-0372",
+    "section": "drug_interactions",
+    "score": 16.078
+   },
+   {
+    "rank": 39,
+    "code": "DRUG-0121",
+    "section": "warnings_and_cautions",
+    "score": 16.0559
+   },
+   {
+    "rank": 40,
+    "code": "DRUG-0257",
+    "section": "drug_interactions",
+    "score": 16.0064
+   },
+   {
+    "rank": 41,
+    "code": "DRUG-0393",
+    "section": "warnings_and_cautions",
+    "score": 15.9895
+   },
+   {
+    "rank": 42,
+    "code": "DRUG-0706",
+    "section": "warnings",
+    "score": 15.9523
+   },
+   {
+    "rank": 43,
+    "code": "DRUG-0216",
+    "section": "pregnancy",
+    "score": 15.8512
+   },
+   {
+    "rank": 44,
+    "code": "DRUG-0223",
+    "section": "pregnancy",
+    "score": 15.8512
+   },
+   {
+    "rank": 45,
+    "code": "DRUG-0170",
+    "section": "use_in_specific_populations",
+    "score": 15.7624
+   },
+   {
+    "rank": 46,
+    "code": "DRUG-0086",
+    "section": "warnings_and_cautions",
+    "score": 15.751
+   },
+   {
+    "rank": 47,
+    "code": "DRUG-0138",
+    "section": "warnings_and_cautions",
+    "score": 15.7226
+   },
+   {
+    "rank": 48,
+    "code": "DRUG-0044",
+    "section": "warnings_and_cautions",
+    "score": 15.7107
+   },
+   {
+    "rank": 49,
+    "code": "DRUG-0286",
+    "section": "use_in_specific_populations",
+    "score": 15.6712
+   },
+   {
+    "rank": 50,
+    "code": "DRUG-0215",
+    "section": "warnings",
+    "score": 15.6571
+   }
+  ]
+ },
+ "sweep": [
+  {
+   "cutoff_chunks": 50,
+   "approx_tokens": 44200,
+   "pairs": 19,
+   "pairs_intact": 1,
+   "pct": 5.3,
+   "without_q15_pairs": 15,
+   "without_q15_intact": 1,
+   "details": [
+    {
+     "question_id": "Q01",
+     "pair": [
+      "DRUG-0007",
+      "DRUG-0044"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q02",
+     "pair": [
+      "DRUG-0003",
+      "DRUG-0121"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q03",
+     "pair": [
+      "DRUG-0002",
+      "DRUG-0007"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0076",
+      "DRUG-0147"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0147",
+      "DRUG-0207"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0147",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q05",
+     "pair": [
+      "DRUG-0056",
+      "DRUG-1554"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q06",
+     "pair": [
+      "DRUG-0011",
+      "DRUG-0053"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q06",
+     "pair": [
+      "DRUG-0030",
+      "DRUG-0314"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q10",
+     "pair": [
+      "DRUG-0003",
+      "DRUG-0405"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q12",
+     "pair": [
+      "DRUG-0006",
+      "DRUG-0053"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q12",
+     "pair": [
+      "DRUG-0017",
+      "DRUG-0047"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q13",
+     "pair": [
+      "DRUG-0001",
+      "DRUG-0019"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q14",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q14",
+     "pair": [
+      "DRUG-0060",
+      "DRUG-1264"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0041"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0060",
+      "DRUG-1264"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0121",
+      "DRUG-0350"
+     ],
+     "intact": false
+    }
+   ]
+  },
+  {
+   "cutoff_chunks": 100,
+   "approx_tokens": 88400,
+   "pairs": 19,
+   "pairs_intact": 1,
+   "pct": 5.3,
+   "without_q15_pairs": 15,
+   "without_q15_intact": 1,
+   "details": [
+    {
+     "question_id": "Q01",
+     "pair": [
+      "DRUG-0007",
+      "DRUG-0044"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q02",
+     "pair": [
+      "DRUG-0003",
+      "DRUG-0121"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q03",
+     "pair": [
+      "DRUG-0002",
+      "DRUG-0007"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0076",
+      "DRUG-0147"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0147",
+      "DRUG-0207"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0147",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q05",
+     "pair": [
+      "DRUG-0056",
+      "DRUG-1554"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q06",
+     "pair": [
+      "DRUG-0011",
+      "DRUG-0053"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q06",
+     "pair": [
+      "DRUG-0030",
+      "DRUG-0314"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q10",
+     "pair": [
+      "DRUG-0003",
+      "DRUG-0405"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q12",
+     "pair": [
+      "DRUG-0006",
+      "DRUG-0053"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q12",
+     "pair": [
+      "DRUG-0017",
+      "DRUG-0047"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q13",
+     "pair": [
+      "DRUG-0001",
+      "DRUG-0019"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q14",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q14",
+     "pair": [
+      "DRUG-0060",
+      "DRUG-1264"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0041"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0060",
+      "DRUG-1264"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0121",
+      "DRUG-0350"
+     ],
+     "intact": false
+    }
+   ]
+  },
+  {
+   "cutoff_chunks": 250,
+   "approx_tokens": 221000,
+   "pairs": 19,
+   "pairs_intact": 5,
+   "pct": 26.3,
+   "without_q15_pairs": 15,
+   "without_q15_intact": 3,
+   "details": [
+    {
+     "question_id": "Q01",
+     "pair": [
+      "DRUG-0007",
+      "DRUG-0044"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q02",
+     "pair": [
+      "DRUG-0003",
+      "DRUG-0121"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q03",
+     "pair": [
+      "DRUG-0002",
+      "DRUG-0007"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0076",
+      "DRUG-0147"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0147",
+      "DRUG-0207"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0147",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q05",
+     "pair": [
+      "DRUG-0056",
+      "DRUG-1554"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q06",
+     "pair": [
+      "DRUG-0011",
+      "DRUG-0053"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q06",
+     "pair": [
+      "DRUG-0030",
+      "DRUG-0314"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q10",
+     "pair": [
+      "DRUG-0003",
+      "DRUG-0405"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q12",
+     "pair": [
+      "DRUG-0006",
+      "DRUG-0053"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q12",
+     "pair": [
+      "DRUG-0017",
+      "DRUG-0047"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q13",
+     "pair": [
+      "DRUG-0001",
+      "DRUG-0019"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q14",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0350"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q14",
+     "pair": [
+      "DRUG-0060",
+      "DRUG-1264"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0041"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0060",
+      "DRUG-1264"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0121",
+      "DRUG-0350"
+     ],
+     "intact": false
+    }
+   ]
+  },
+  {
+   "cutoff_chunks": 500,
+   "approx_tokens": 442000,
+   "pairs": 19,
+   "pairs_intact": 15,
+   "pct": 78.9,
+   "without_q15_pairs": 15,
+   "without_q15_intact": 13,
+   "details": [
+    {
+     "question_id": "Q01",
+     "pair": [
+      "DRUG-0007",
+      "DRUG-0044"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q02",
+     "pair": [
+      "DRUG-0003",
+      "DRUG-0121"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q03",
+     "pair": [
+      "DRUG-0002",
+      "DRUG-0007"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0076",
+      "DRUG-0147"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0147",
+      "DRUG-0207"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q04",
+     "pair": [
+      "DRUG-0147",
+      "DRUG-0350"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q05",
+     "pair": [
+      "DRUG-0056",
+      "DRUG-1554"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q06",
+     "pair": [
+      "DRUG-0011",
+      "DRUG-0053"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q06",
+     "pair": [
+      "DRUG-0030",
+      "DRUG-0314"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q10",
+     "pair": [
+      "DRUG-0003",
+      "DRUG-0405"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q12",
+     "pair": [
+      "DRUG-0006",
+      "DRUG-0053"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q12",
+     "pair": [
+      "DRUG-0017",
+      "DRUG-0047"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q13",
+     "pair": [
+      "DRUG-0001",
+      "DRUG-0019"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q14",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0350"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q14",
+     "pair": [
+      "DRUG-0060",
+      "DRUG-1264"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0041"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0013",
+      "DRUG-0350"
+     ],
+     "intact": false
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0060",
+      "DRUG-1264"
+     ],
+     "intact": true
+    },
+    {
+     "question_id": "Q15",
+     "pair": [
+      "DRUG-0121",
+      "DRUG-0350"
+     ],
+     "intact": false
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  [
+   "Q01",
+   "DRUG-0007",
+   "DRUG-0044"
+  ],
+  [
+   "Q02",
+   "DRUG-0003",
+   "DRUG-0121"
+  ],
+  [
+   "Q03",
+   "DRUG-0002",
+   "DRUG-0007"
+  ],
+  [
+   "Q04",
+   "DRUG-0076",
+   "DRUG-0147"
+  ],
+  [
+   "Q04",
+   "DRUG-0147",
+   "DRUG-0207"
+  ],
+  [
+   "Q04",
+   "DRUG-0147",
+   "DRUG-0350"
+  ],
+  [
+   "Q05",
+   "DRUG-0056",
+   "DRUG-1554"
+  ],
+  [
+   "Q06",
+   "DRUG-0011",
+   "DRUG-0053"
+  ],
+  [
+   "Q06",
+   "DRUG-0030",
+   "DRUG-0314"
+  ],
+  [
+   "Q10",
+   "DRUG-0003",
+   "DRUG-0405"
+  ],
+  [
+   "Q12",
+   "DRUG-0006",
+   "DRUG-0053"
+  ],
+  [
+   "Q12",
+   "DRUG-0017",
+   "DRUG-0047"
+  ],
+  [
+   "Q13",
+   "DRUG-0001",
+   "DRUG-0019"
+  ],
+  [
+   "Q14",
+   "DRUG-0013",
+   "DRUG-0350"
+  ],
+  [
+   "Q14",
+   "DRUG-0060",
+   "DRUG-1264"
+  ],
+  [
+   "Q15",
+   "DRUG-0013",
+   "DRUG-0041"
+  ],
+  [
+   "Q15",
+   "DRUG-0013",
+   "DRUG-0350"
+  ],
+  [
+   "Q15",
+   "DRUG-0060",
+   "DRUG-1264"
+  ],
+  [
+   "Q15",
+   "DRUG-0121",
+   "DRUG-0350"
+  ]
+ ],
+ "method": "Retrieval coverage test. BM25 query is question text only. Pair instances selected from Savant claims that passed verification at QC review. One BM25 variant, not iterative retrieval."
+}

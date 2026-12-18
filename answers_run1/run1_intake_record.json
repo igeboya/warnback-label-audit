@@ -1,0 +1,38 @@
+{
+ "note": "Raw empty answer files from run 1 were deleted by the operator before preservation and are not available. This intake record is reconstructed from the run log and intake checker output; no answer text is fabricated.",
+ "prompt": "first prompt, max_tokens 16384, temperature 1",
+ "empty_capped": [
+  "Q01",
+  "Q03",
+  "Q05",
+  "Q06",
+  "Q07",
+  "Q08",
+  "Q09",
+  "Q10",
+  "Q11",
+  "Q12",
+  "Q14"
+ ],
+ "ok": {
+  "Q02": {
+   "claims": 4,
+   "completion_tokens": 5007,
+   "reasoning_tokens": 4485
+  },
+  "Q04": {
+   "claims": 3,
+   "completion_tokens": 15627,
+   "reasoning_tokens": 14801
+  },
+  "Q13": {
+   "claims": 3,
+   "completion_tokens": 11274,
+   "reasoning_tokens": 10513
+  }
+ },
+ "zero_claims": [
+  "Q15"
+ ],
+ "rerun": "12 questions rerun with brief-reasoning prompt, at most 5 claims, quotes under 25 words, max_tokens 65536, automatic retry on connection errors."
+}
